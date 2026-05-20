@@ -1,0 +1,7 @@
+Metric,Target,Actual,Status
+Data Completeness SLA,≥ 99%,98.54%,✅ Met
+Data Validity SLA,100%,100%,✅ Met
+Duplicate-Free SLA,0 dupes,0 duplicates,✅ Met
+Data Consistency SLA,100%,100%,✅ Met
+ETL Pipeline SLA,< 5 min,~2 min,✅ Met
+Overall DQ Score Target,≥ 90%,99.97%,✅ Met

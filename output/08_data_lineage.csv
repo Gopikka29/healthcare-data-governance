@@ -1,0 +1,8 @@
+stage,system,format,columns,transformation
+Source,Hospital Management System (HMS),CSV Export,All 18 columns,None — raw extract
+Ingestion,ETL Pipeline (Python),DataFrame,All 18 columns,"Load, type casting, null detection"
+Cleansing,ETL Pipeline (Python),DataFrame,"Bed Grade, City_Code_Patient",Median/mode imputation for nulls
+Standardise,ETL Pipeline (Python),DataFrame,All categorical columns,"Strip, title case, snake_case rename"
+Enrichment,ETL Pipeline (Python),DataFrame,New derived columns,"severity_score, admission_priority, high_deposit_flag"
+Storage,SQLite Database,DB Table,All columns + derived,Loaded to patient_data_clean table
+Reporting,Power BI / CSV Reports,Dashboard/CSV,All quality metrics,Aggregated DQ scores and compliance reports

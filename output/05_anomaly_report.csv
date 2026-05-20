@@ -1,0 +1,4 @@
+Column,Lower_Bound,Upper_Bound,Outlier_Count,Outlier_%,Status
+Admission_Deposit,2351.5,7243.5,12316,3.87,✅ PASS
+Visitors with Patient,-1.0,7.0,9804,3.08,✅ PASS
+Available Extra Rooms in Hospital,-1.0,7.0,1351,0.42,✅ PASS

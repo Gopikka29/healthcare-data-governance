@@ -1,0 +1,5 @@
+Column,Valid_Values,Invalid_Count,Validity_%,Status
+Severity of Illness,"['Minor', 'Moderate', 'Extreme']",0,100.0,✅ PASS
+Type of Admission,"['Emergency', 'Trauma', 'Urgent']",0,100.0,✅ PASS
+Ward_Type,"['P', 'Q', 'R', 'S', 'T', 'U']",0,100.0,✅ PASS
+Hospital_region_code,"['X', 'Y', 'Z']",0,100.0,✅ PASS

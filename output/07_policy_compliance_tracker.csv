@@ -1,0 +1,6 @@
+policy_id,policy_name,requirement,columns_in_scope,compliance_status,last_audit_date,next_review_date,owner
+POL-001,Data Completeness Standard,All mandatory fields must have 99%+ completeness,"case_id, Hospital_code, patientid, Department",Compliant,2026-05-20,2026-06-30,Data Governance Team
+POL-002,PII Data Protection Policy,"PII columns must be flagged, access-controlled, and HIPAA compliant","patientid, City_Code_Patient, Age",Compliant,2026-05-20,2026-06-30,Data Privacy Officer
+POL-003,Data Validity Standard,Categorical fields must only contain approved values,"Severity of Illness, Type of Admission, Ward_Type",Compliant,2026-05-20,2026-06-30,Data Quality Team
+POL-004,Missing Data Remediation Policy,Columns with >1% nulls must have approved imputation strategy documented,"Bed Grade, City_Code_Patient",Remediated,2026-05-20,2026-09-30,Data Management Team
+POL-005,Data Retention Policy,Patient records must be retained for 7 years per healthcare regulations,All patient records,Compliant,2026-05-20,2027-01-01,Legal & Compliance Team

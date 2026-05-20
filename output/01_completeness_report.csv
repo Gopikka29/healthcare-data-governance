@@ -1,0 +1,19 @@
+Column,Total_Records,Null_Count,Completeness_%,Status
+case_id,318438,0,100.0,✅ PASS
+Hospital_code,318438,0,100.0,✅ PASS
+Hospital_type_code,318438,0,100.0,✅ PASS
+City_Code_Hospital,318438,0,100.0,✅ PASS
+Hospital_region_code,318438,0,100.0,✅ PASS
+Available Extra Rooms in Hospital,318438,0,100.0,✅ PASS
+Department,318438,0,100.0,✅ PASS
+Ward_Type,318438,0,100.0,✅ PASS
+Ward_Facility_Code,318438,0,100.0,✅ PASS
+Bed Grade,318438,113,99.96,⚠️ WARN
+patientid,318438,0,100.0,✅ PASS
+City_Code_Patient,318438,4532,98.58,⚠️ WARN
+Type of Admission,318438,0,100.0,✅ PASS
+Severity of Illness,318438,0,100.0,✅ PASS
+Visitors with Patient,318438,0,100.0,✅ PASS
+Age,318438,0,100.0,✅ PASS
+Admission_Deposit,318438,0,100.0,✅ PASS
+Stay,318438,0,100.0,✅ PASS

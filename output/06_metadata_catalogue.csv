@@ -1,0 +1,19 @@
+column_name,data_type,nullable,null_count,unique_values,sample_values,data_owner,classification,governance_policy,last_reviewed,quality_flag
+case_id,int64,No,0,318438,"[np.int64(1), np.int64(2), np.int64(3)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Hospital_code,int64,No,0,32,"[np.int64(8), np.int64(2), np.int64(10)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Hospital_type_code,str,No,0,7,"['c', 'e', 'b']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+City_Code_Hospital,int64,No,0,11,"[np.int64(3), np.int64(5), np.int64(1)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Hospital_region_code,str,No,0,3,"['Z', 'X', 'Y']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Available Extra Rooms in Hospital,int64,No,0,18,"[np.int64(3), np.int64(2), np.int64(1)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Department,str,No,0,5,"['radiotherapy', 'anesthesia', 'gynecology']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Ward_Type,str,No,0,6,"['R', 'S', 'Q']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Ward_Facility_Code,str,No,0,6,"['F', 'E', 'D']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Bed Grade,float64,Yes,113,4,"[np.float64(2.0), np.float64(3.0), np.float64(4.0)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Review Required
+patientid,int64,No,0,92017,"[np.int64(31397), np.int64(63418), np.int64(8088)]",Data Management & Governance Team,PII,GDPR_HIPAA_Compliant,2026-05-20,Approved
+City_Code_Patient,float64,Yes,4532,37,"[np.float64(7.0), np.float64(8.0), np.float64(2.0)]",Data Management & Governance Team,PII,GDPR_HIPAA_Compliant,2026-05-20,Review Required
+Type of Admission,str,No,0,3,"['Emergency', 'Trauma', 'Urgent']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Severity of Illness,str,No,0,3,"['Extreme', 'Moderate', 'Minor']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Visitors with Patient,int64,No,0,28,"[np.int64(2), np.int64(4), np.int64(3)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Age,str,No,0,10,"['51-60', '71-80', '31-40']",Data Management & Governance Team,PII,Standard,2026-05-20,Approved
+Admission_Deposit,float64,No,0,7300,"[np.float64(4911.0), np.float64(5954.0), np.float64(4745.0)]",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
+Stay,str,No,0,11,"['0-10', '41-50', '31-40']",Data Management & Governance Team,Operational,Standard,2026-05-20,Approved
